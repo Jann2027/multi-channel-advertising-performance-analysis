@@ -1,13 +1,6 @@
 # 🚀 Global Digital Advertising Performance Analysis
 
 > **Business-focused marketing analytics using Python, MySQL, and Power BI**
-
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-black?logo=pandas)
-![MySQL](https://img.shields.io/badge/MySQL-Database-blue?logo=mysql)
-![Power%20BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
-![License](https://img.shields.io/badge/License-MIT-green)
-
 ---
 
 # 📖 Project Overview
@@ -140,7 +133,6 @@ Global-Digital-Advertising-Performance-Analysis/
 
 │── README.md
 │── requirements.txt
-│── LICENSE
 ```
 
 ---
@@ -330,22 +322,4 @@ Summarizes the project into actionable business recommendations for decision-mak
 
 ---
 
-
-## Author
-
-### Saad Maher
-
-Data Analyst focused on transforming raw data into clear insights using **Python, SQL, Excel, and Power BI**.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Immobre-181717?style=for-the-badge\&logo=github)](https://github.com/Immobre)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saad_Maher-0A66C2?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/saad-m-83b846356/)
-
-*Feel free to explore my other projects and connect with me.*
-
-
----
-
-## License
-
-This project is licensed under the MIT License.
 
