@@ -1,4 +1,4 @@
-# 🚀 Global Digital Advertising Performance Analysis
+# Multi-Channel Advertising Performance & Optimization
 
 > **Business-focused marketing analytics using Python, MySQL, and Power BI**
 ---
